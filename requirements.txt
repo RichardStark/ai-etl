@@ -1,0 +1,7 @@
+streamlit
+openai
+supabase
+python-dotenv
+langchain-text-splitters
+pypdf
+requests
